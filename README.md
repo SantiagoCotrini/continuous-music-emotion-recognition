@@ -46,6 +46,19 @@ _(Note: The static test-set evaluation of the best performing fold achieved an e
 
 ---
 
+## 💽 Dataset (DEAM)
+
+This project utilizes the **MediaEval Database for Emotional Analysis in Music (DEAM)**. Due to licensing and size constraints, the raw audio files (`.mp3`) and original annotations (`.csv`) are not included in this repository.
+
+To fully reproduce this project, please download the dataset from its official source and place it in the corresponding directories:
+
+1. Download the dataset from the [official DEAM repository](https://cvml.unige.ch/databases/DEAM/).
+2. Place the extracted audio files in `data/raw/DEAM_audio/MEMD_audio/`.
+3. Place the annotations in `data/raw/DEAM_Annotations/`.
+
+**Dataset Reference:**
+> Aljanaki, A., Yang, Y. H., & Soleymani, M. (2017). *Developing a benchmark for emotional analysis of music*. PLoS one, 12(3), e0173392.
+
 ## 🚀 Installation & Usage
 
 ### 1. Clone the repository
