@@ -1,0 +1,32 @@
+# ==========================================
+# 1. Data and Audio (Heavy files)
+# ==========================================
+data/raw/
+data/processed/
+*.mp3
+*.wav
+*.npy
+*.csv
+
+# ==========================================
+# 2. Model Weights (Exceeds GitHub 100MB limit)
+# ==========================================
+models/*.pth
+models/*.pkl
+models/cv_weights/
+
+# ==========================================
+# 3. Virtual Environments and Cache
+# ==========================================
+venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# ==========================================
+# 4. OS and IDE specific files
+# ==========================================
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,19 @@
+# Audio Processing
+librosa==0.10.1
+audioread==3.0.1
+soundfile==0.12.1
+
+# Data Manipulation and Classic Machine Learning
+numpy==1.26.4
+pandas==2.2.1
+scikit-learn==1.4.1.post1
+
+# Deep Learning (PyTorch)
+torch==2.2.1
+torchaudio==2.2.1
+
+# Visualization and Environment
+matplotlib==3.8.3
+seaborn==0.13.2
+jupyter==1.0.0
+tqdm==4.66.2
